@@ -1,7 +1,0 @@
-**/*
-!out/*.js
-!package.json
-!README.md
-!LICENSE
-!assets/*.png
-!assets/branchlight.svg
